@@ -6,14 +6,14 @@
 }
 
 .eyebrow {
-     color: #a78bfa;
+     color: #168BFF;
     font-size: 0.8rem;
     font-weight: bold;
     text-transform: uppercase;
     margin-top: 50px;
     display: inline-block;
     padding: 6px 16px;
-    background-color: rgba(61, 37, 102, 0.4);
+    background-color: rgba(39, 12, 160, 0.4);
     border-radius: 9999px;
 }
 
@@ -39,7 +39,7 @@ button {
 
 .signup-button
     {
-        background-color: #972eec;
+        background-color: #168BFF;
         color: #ffffff;
         text-decoration: none;
         align-items: center;
@@ -81,7 +81,7 @@ button {
 }
 
 .primary-button {
-    background-color: #972eec;
+    background-color: #168BFF;
     color: #ffffff;
     font-size: 1.5rem;
     padding: 24px 36px;
@@ -93,7 +93,7 @@ button {
 }
 
 .primary-button:hover {
-    background-color: #7a1fc4;
+    background-color: #168aff96;
 }
 
 .hero-description {
@@ -121,4 +121,22 @@ button {
 
 .footer{
     text-align: center;
+}
+
+.hero-background{
+    position: absolute;
+    right: 5%;
+    top: 8%;
+    background-image: url("rocket-league.jpg");
+
+    mask-image: 
+        linear-gradient(to right, transparent 0%, black 15%, black 10%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 50%, black 10%, transparent 85%);
+
+    mask-composite: intersect;
+    height: 500px;
+    width: 800px;
+    background-position: center;
+    background-size: contain;
+
 }

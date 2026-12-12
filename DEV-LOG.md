@@ -275,3 +275,25 @@ Calculate statistics from saved match data
 ### Currently working on
 
 Nothing, I'm moving onto the actual stat display
+
+## 12/12/26
+
+## I moved house and it took a while to set my pc back up
+
+## I decided to shift the apps function from branching across multiple games to being specifically designed for Rocket League stats
+
+### Additions to the app
+
+Changed the theme and general wording to match the new Rocket League theme
+
+Added a Rocket League image that fades smoothy into the background after enduring an hour of gradient hell
+
+### What to do next
+
+Change the dashboard to focus specifically on Rocket League rather than asking to select a game
+
+Calculate statistics from saved match data
+
+### Currently working on
+
+Changing the app's theme to Rocket League

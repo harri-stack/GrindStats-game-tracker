@@ -10,16 +10,16 @@ body {
     flex-direction: column;
     align-items: center;
     padding: 20px 16px;
-    background-color: #962eec34;
+    background-color: #168aff33;
     max-width: 1000px;
     margin: 0px auto;
     border-radius: 8px;
-    border: 1px solid #8a1994;
+    border: 1px solid #1a5da0;
     margin-top: 100px;
 }
 
 .login-button {
-    background-color: #972eec;
+    background-color: #168BFF;
     color: #ffffff;
     text-decoration: none;
     align-items: center;
@@ -46,5 +46,5 @@ body {
 }
 
 .signup-link {
-    color: #8c6ea5;
+    color: #168aff8c;
 }

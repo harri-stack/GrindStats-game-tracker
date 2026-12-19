@@ -297,3 +297,17 @@ Calculate statistics from saved match data
 ### Currently working on
 
 Changing the app's theme to Rocket League
+
+## 14/12/26
+
+### Additions to the app
+
+Further shifted the theme to Rocket League
+
+Started a sidebar on the main dashboard
+
+## 19/12/26
+
+### Additions to the app
+
+Further developed sidebar

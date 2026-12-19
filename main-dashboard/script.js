@@ -3,7 +3,7 @@ console.log("Logged in user:", username);
 
 const welcomeMessage = document.querySelector(".welcome-message");
 if (username) {
-    welcomeMessage.textContent = `Welcome back, ${username}!`;
+    welcomeMessage.textContent =`Welcome back, ${username}!`;
 }
 
 function logoutButton(event) {

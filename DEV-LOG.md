@@ -311,3 +311,17 @@ Started a sidebar on the main dashboard
 ### Additions to the app
 
 Further developed sidebar
+
+Finished sidebar appearance
+
+### What to do next
+
+Create a full dashboard layout ready for statistic display
+
+Calculate statistics from saved match data
+
+### Currently working on
+
+Creating a full dashboard layout
+
+Getting approved as a GitHub student

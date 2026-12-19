@@ -26,7 +26,6 @@ body {
     display: flex;
     justify-content: space-between;
     border-bottom: 1px solid rgba(255, 255, 255, 0.089);
-    margin-left: 100px;
     padding: 8px 0;
 }
 
@@ -38,6 +37,8 @@ body {
     border-radius: 8px;
     text-align: center;
     margin-top: 20px;
+    margin-left: auto;
+    width: 85.2%;
 }
 
 .motivational-message {
@@ -51,190 +52,6 @@ body {
     color: #ffffff;
 }
 
-.available-games {
-display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    padding: 30px;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.game-card {
-    height: 220px;
-    border-radius: 12px;
-    background-size: cover;
-    background-position: center;
-    width: 300px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding: 20px;
-    color: white;
-}
-
-.rocket-league {
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0) 20%, #000000 100%), url("./images/rocket-league.jpg");
-    background-size: cover;
-    background-position: center;
-    height: 220px;
-    width: 300px;
-    margin-left: 20px;
-}
-
-.select-rocket-league {
-    color: white;
-    background-color: #0f081d;
-    padding: 10px 20px;
-    margin-top: 10px;
-    border-color: #8941a5;
-    border-width: 2px;
-    border-radius: 9999px;
-    border-style: solid;
-    width: 150px;
-    align-self: center;
-}
-
-.select-rocket-league:hover {
-    background-color: #281e41;
-    cursor: pointer;
-}
-
-.placeholder-game {
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0) 20%, #000000 100%), url("./images/placeholder.png");
-    background-size: cover;
-    background-position: center;
-    height: 220px;
-    width: 300px;
-    margin-left: 20px;
-}
-
-.select-placeholder {
-    color: white;
-    background-color: #0f081d;
-    padding: 10px 20px;
-    margin-top: 10px;
-    border-color: #8941a5;
-    border-width: 2px;
-    border-radius: 9999px;
-    border-style: solid;
-    width: 150px;
-    align-self: center;
-}
-
-.select-placeholder:hover {
-    background-color: #281e41;
-    cursor: pointer;
-}
-
-.placeholder-game2 {
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0) 20%, #000000 100%), url("./images/placeholder.png");
-    background-size: cover;
-    background-position: center;
-    height: 220px;
-    width: 300px;
-    margin-left: 20px;
-}
-
-.select-placeholder2 {
-    color: white;
-    background-color: #0f081d;
-    padding: 10px 20px;
-    margin-top: 10px;
-    border-color: #8941a5;
-    border-width: 2px;
-    border-radius: 9999px;
-    border-style: solid;
-    width: 150px;
-    align-self: center;
-}
-
-.select-placeholder2:hover {
-    background-color: #281e41;
-    cursor: pointer;
-}
-
-.placeholder-game3 {
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0) 20%, #000000 100%), url("./images/placeholder.png");
-    background-size: cover;
-    background-position: center;
-    height: 220px;
-    width: 300px;
-    margin-left: 20px;
-}
-
-.select-placeholder3 {
-    color: white;
-    background-color: #0f081d;
-    padding: 10px 20px;
-    margin-top: 10px;
-    border-color: #8941a5;
-    border-width: 2px;
-    border-radius: 9999px;
-    border-style: solid;
-    width: 150px;
-    align-self: center;
-}
-
-.select-placeholder3:hover {
-    background-color: #281e41;
-    cursor: pointer;
-}
-
-.placeholder-game4 {
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0) 20%, #000000 100%), url("./images/placeholder.png");
-    background-size: cover;
-    background-position: center;
-    height: 220px;
-    width: 300px;
-    margin-left: 20px;
-}
-
-.select-placeholder4 {
-    color: white;
-    background-color: #0f081d;
-    padding: 10px 20px;
-    margin-top: 10px;
-    border-color: #8941a5;
-    border-width: 2px;
-    border-radius: 9999px;
-    border-style: solid;
-    width: 150px;
-    align-self: center;
-}
-
-.select-placeholder4:hover {
-    background-color: #281e41;
-    cursor: pointer;
-}
-
-.placeholder-game5 {
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0) 20%, #000000 100%), url("./images/placeholder.png");
-    background-size: cover;
-    background-position: center;
-    height: 220px;
-    width: 300px;
-    margin-left: 20px;
-}
-
-.select-placeholder5 {
-    color: white;
-    background-color: #0f081d;
-    padding: 10px 20px;
-    margin-top: 10px;
-    border-color: #8941a5;
-    border-width: 2px;
-    border-radius: 9999px;
-    border-style: solid;
-    width: 150px;
-    align-self: center;
-}
-
-.select-placeholder5:hover {
-    background-color: #281e41;
-    cursor: pointer;
-}
-
 .logo {
     margin-left: 10px;
     text-decoration: none;
@@ -242,6 +59,12 @@ display: grid;
     font-size: 30px;
     margin-top: 4px;
     font-weight: bold;
+}
+
+.upper-stat-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    transform: translateX(370px);
 }
 
 .sidebar-logo{
@@ -255,12 +78,12 @@ display: grid;
     max-width: 100%;
     height: 300px;
     width: 300px;
-    transform: translateY(-275px);
+    transform: translateY(-320px);
 }
 
 .description {
     position: absolute;
-    transform: translate(10px, -166px);
+    transform: translate(10px, -180px);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
@@ -269,7 +92,7 @@ display: grid;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    top: 24.5vh;
+    top: 6vh;
     bottom: 0;
     gap: 12px;
     border-right:#ffffff2c solid 1px;
@@ -289,11 +112,11 @@ display: grid;
     height: 300px;
     width: 335px;
     transform:translateX(-80px);
-    transform:translateY(230px);
+    transform:translateY(300px);
     max-height: 100vh;
     max-width: 100%;
     background-image: url(images/sidebar-background.png);
-    mask-image: linear-gradient(to top, black 80%, transparent 97%);
+    mask-image: linear-gradient(to top, black 80%, transparent 99%);
     z-index: -1;
 }
 

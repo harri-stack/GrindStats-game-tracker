@@ -325,3 +325,29 @@ Calculate statistics from saved match data
 Creating a full dashboard layout
 
 Getting approved as a GitHub student
+
+## 20/12/26
+
+### Problem
+
+Any tiny screen ratio adjustments would malform the app entirely
+
+### Solution
+
+Added constraints and relative sizes to the stylesheet to stop it from changing *too much*
+
+### Additions to the app
+
+Improved the site responsiveness layout
+
+Progressed the dashboard layout - started properly understanding padding and CSS laws
+
+### What to do next
+
+Further progress the dashboard layout
+
+Calculate statistics based on match data
+
+### Currently working on
+
+Creating a dashboard layout in HTML and CSS

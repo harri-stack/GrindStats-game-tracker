@@ -81,6 +81,47 @@ body {
     border-radius: 8px;
 }
 
+.stat-card h2 {
+    transform: translateY(-30px);
+    display: flex;
+    position: relative;
+    margin-left: auto;
+}
+
+.stat-card p:not(.highest-rank-info) {
+    font-weight: bold;
+    font-size: 50px;
+    position: absolute;
+}
+
+.stat-card p.highest-rank-info {
+    position: absolute;
+    transform: translate(0, 50px);
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.stat-card h2.rank-queue {
+    transform: translate(10px,-30px);
+    color: rgb(0, 119, 255);
+}
+
+.stat-card h2.win-rate {
+    transform: translate(-20px,-30px);
+}
+
+.stat-card h2.total-matches {
+    transform: translate(10px,-30px);
+}
+
+.stat-card img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    
+}
+
+
 .sidebar-logo{
     background-image: url(images/sidebar-logo.png);
     position: absolute;

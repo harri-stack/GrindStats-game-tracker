@@ -351,3 +351,9 @@ Calculate statistics based on match data
 ### Currently working on
 
 Creating a dashboard layout in HTML and CSS
+
+## 21/12/26
+
+### Additions to the app
+
+Finished the template for the main 3 dashboard stat displays
